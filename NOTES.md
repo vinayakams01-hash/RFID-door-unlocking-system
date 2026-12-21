@@ -24,7 +24,3 @@ check these on your hardware.
   integration with cameras. The code does not implement these. In your README and CV, claim
   only what you built (RFID authentication, 3-attempt lockout, manager card, key mode, LCD
   and LED feedback, audit log).
-
-## Not included
-The internship report PDF is not in this repository. If you want to add it, put it in `docs/`
-and check that you are comfortable sharing the company name and college details publicly.
